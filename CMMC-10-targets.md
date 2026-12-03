@@ -8,7 +8,7 @@ Live-check: the job boards (Indeed, Paylocity, ClearanceJobs, etc.) are blocked 
 | # | Company | Location | Domain | Job post (CMMC evidence) | Freshness | Who to email |
 |---|---|---|---|---|---|---|
 | 1 | ~~Aetos Systems~~ DROPPED | Huntsville, AL | — | CMMC role no longer on LinkedIn (Dec 3: 9 open jobs, none CMMC). 201-500 staff, IT services firm, so it likely does compliance in-house | Closed | — |
-| 2 | Treske Precision Machining | Sherwood, OR | treske.com (confirm) | Quality Engineer: "AS9100 Rev D, ITAR and CMMC 2.0" in quality docs; space & defense machine shop | ~1 month | Owner / President, Quality Manager |
+| 2 | Treske Precision Machining (DOWNGRADED) | Sherwood, OR | treske.com | Dec 3: careers page only shows CMM Operator/Quality Inspector (no CMMC). Quality Engineer CMMC post gone. Still ITAR, space & defense shop | Signal gone | Owner / President (soft angle, no hiring hook) |
 | 3 | Combined Metals of Chicago | Hillside, IL | combinedmetals.com (confirm) | IT Administrator: supports CMMC compliance, evidence collection, documentation | Recent (Nov aggregator) | President / Controller |
 | 4 | AML3D USA | Akron, OH | aml3d.com | US IT & Compliance Specialist ($100–130K): NIST, CMMC 2.0, DFARS; metal 3D printing for US Navy | Recent | US GM / Head of US Ops |
 | 5 | Herrick Technology Laboratories | Germantown, MD | herricktechlabs.com (confirm) | IT Systems Administrator: CMMC Level 2 / NIST 800-171 docs and assessment readiness, GCC High | Recent, date not shown | President / CEO |
