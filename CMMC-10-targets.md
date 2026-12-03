@@ -15,7 +15,7 @@ Live-check: the job boards (Indeed, Paylocity, ClearanceJobs, etc.) are blocked 
 | 6 | Complete Turbine Services = CTS Engines (DOWNGRADED) | Coral Springs, FL | ctsengines.com (confirm) | Dec 3: 11 open jobs (MRO techs, Director of QA, Sr QA Engineer); the IT Security & Compliance Manager CMMC post is gone | Signal gone | President / Director of QA (soft angle) |
 | 7 | Prevailance | Virginia Beach, VA | prevailance.com (confirm) | Systems Administrator / CMMC Implementation Specialist: "lead the company through upcoming CMMC assessments" | UNCONFIRMED: Dec 3 'filled' list (49 of 81) doesn't show the CMMC role; check the open list | President / CEO |
 | 8 | Waterfront Training Solutions | Chesapeake, VA | find | IT Systems & Compliance Specialist + Director of IT & Cybersecurity (CMMC, SSPs, POA&Ms) | Recent | Owner / CEO |
-| 9 | Knight Federal Solutions | Orlando, FL | knightfed.com (confirm) | Network Administrator / CMMC Point of Contact: C3PAO assessment support | Recent | CEO / IT Manager |
+| 9 | Knight Federal Solutions (DROPPED) | Orlando, FL | knightfed.com | Dec 3: 40 open jobs; the Network Admin / CMMC POC post is gone (only a 'Systems Administrator – KFS Corporate' from 10/23). Mid-size intel/IT contractor, already doing C3PAO, so has a provider | Closed | — |
 | 10 | Wartech Engineering | Livonia, MI (36930 Industrial Rd) | find | IT Manager – Network Admin: "CMMC compliance" central to role; small-business defense contractor (military ground support) | June 2026, may be filled | Owner / President |
 
 Backups: Palomar Products (palomarproducts.com, Rancho Santa Margarita CA), whose CMMC analyst post may be old, and Greenleaf Corporation (Saegertown PA), where CMMC in the IT Manager post is not confirmed.
