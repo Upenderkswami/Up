@@ -1,0 +1,28 @@
+# CMMC demand: 10 targeted contractors (Dec 3, 2026)
+
+Signal: each company has a job post that names CMMC / NIST 800-171 / CUI duties, so it is actively working on compliance.
+Note: CMMC Phase 2 was suspended Jul 13, 2026. Pitch as "readiness / SPRS / self-assessment help," never "Level 2 now required."
+
+Live-check: the job boards (Indeed, Paylocity, ClearanceJobs, etc.) are blocked from my tools, so "freshness" comes from search snapshots. Re-open each post before emailing.
+
+| # | Company | Location | Domain | Job post (CMMC evidence) | Freshness | Who to email |
+|---|---|---|---|---|---|---|
+| 1 | Aetos Systems | Huntsville, AL | find (8(a), woman/Native-owned, ~2007) | Senior IT Generalist / Cybersecurity Lead: SSPs, POA&Ms, CMMC/NIST 800-171/DFARS 7012 | Posted ~3 days ago | President / COO |
+| 2 | Treske Precision Machining | Sherwood, OR | treske.com (confirm) | Quality Engineer: "AS9100 Rev D, ITAR and CMMC 2.0" in quality docs; space & defense machine shop | ~1 month | Owner / President, Quality Manager |
+| 3 | Combined Metals of Chicago | Hillside, IL | combinedmetals.com (confirm) | IT Administrator: supports CMMC compliance, evidence collection, documentation | Recent (Nov aggregator) | President / Controller |
+| 4 | AML3D USA | Akron, OH | aml3d.com | US IT & Compliance Specialist ($100–130K): NIST, CMMC 2.0, DFARS; metal 3D printing for US Navy | Recent | US GM / Head of US Ops |
+| 5 | Herrick Technology Laboratories | Germantown, MD | herricktechlabs.com (confirm) | IT Systems Administrator: CMMC Level 2 / NIST 800-171 docs and assessment readiness, GCC High | Recent, date not shown | President / CEO |
+| 6 | Complete Turbine Services | Coral Springs / Ft Lauderdale, FL | completeturbine.com | IT Security & Compliance Manager: CUI/FCI mapping, GCC High, DoD supply chain | Recent, date not shown | President / VP Ops |
+| 7 | Prevailance | Virginia Beach, VA | prevailance.com (confirm) | Systems Administrator / CMMC Implementation Specialist: "lead the company through upcoming CMMC assessments" | Listed "open now" | President / CEO |
+| 8 | Waterfront Training Solutions | Chesapeake, VA | find | IT Systems & Compliance Specialist + Director of IT & Cybersecurity (CMMC, SSPs, POA&Ms) | Recent | Owner / CEO |
+| 9 | Knight Federal Solutions | Orlando, FL | knightfed.com (confirm) | Network Administrator / CMMC Point of Contact: C3PAO assessment support | Recent | CEO / IT Manager |
+| 10 | Wartech Engineering | Livonia, MI (36930 Industrial Rd) | find | IT Manager – Network Admin: "CMMC compliance" central to role; small-business defense contractor (military ground support) | June 2026, may be filled | Owner / President |
+
+Backups: Palomar Products (palomarproducts.com, Rancho Santa Margarita CA), whose CMMC analyst post may be old, and Greenleaf Corporation (Saegertown PA), where CMMC in the IT Manager post is not confirmed.
+
+## Weaker fits (judgement)
+- #9 Knight Federal already talks about C3PAO assessments, so it may already have a provider. Still worth one email.
+- #10 Wartech's post is from June. Check that it is still open.
+
+## Angle for the email
+"Saw you're hiring a [role] to handle CMMC. Most teams your size bring in an outside provider for the SSP / SPRS score while that seat is open. Want an intro to one we know?"
